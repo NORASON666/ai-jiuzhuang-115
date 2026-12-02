@@ -152,10 +152,12 @@ S = [
       "●2023親子天下企業特別獎",
       "●112年教育部推動數位學習績優徵選PBL優良教案優等"],
       notes="【講稿】先簡單介紹自己。"),
- dict(t="qrpage", kicker="先加入", title="加入今天的 LINE 群組", img="line_group_qr_1202.jpg", lines=[
+ dict(t="qrpage", kicker="先加入", title="今天的 LINE 群組與雲端硬碟", img="line_group_qr_1202.jpg", lines=[
       "掃 QR Code 加入研習 LINE 群",
-      "等一下的發想、作品連結、提示詞範本都丟這裡"],
-      notes="【講稿】請大家先掃 QR Code 加入今天的 LINE 群組，等一下第一個活動就要用。"),
+      "等一下的發想、作品連結、提示詞範本都丟這裡",
+      "研習資料雲端硬碟：\n**is.gd/jiuzhuang1202**"],
+      link="https://is.gd/jiuzhuang1202",
+      notes="【講稿】請大家先掃 QR Code 加入今天的 LINE 群組，等一下第一個活動就要用。\n今天的檔案都在雲端硬碟，網址 is.gd/jiuzhuang1202。"),
  dict(t="cards", kicker="今天的目標", title="今天你會帶走的四個作品", cols=2, cards=[
       ("教學｜Canvas 互動小網頁", "一個教學單元，做成學生能點、能玩的網頁", ""),
       ("教學｜你自己的 skill", "把每次都要交代的做法，存成 AI 的說明書", ""),
